@@ -15,15 +15,16 @@ body {
 }
 
 header {
+  padding: clamp(1vh, 0.25vh, 2vh) 0;
   color: var(--accent-colour);
-  font-size: clamp(1.5rem, 5vw, 2.5rem);
+  font-size: clamp(1.5rem, 5vw, 2rem);
   text-align: center;
-  padding: clamp(1.5vh, 4vh, 5vh) 0;
 }
 
 main {
   background-color: var(--bg-colour);
   color: var(--primary-colour);
+  font-size: clamp(1rem, 2vw, 1.2rem);
   max-width: 700px;
   margin: 4vh auto;
   padding: clamp(2rem, 5vw, 3rem) clamp(1.5rem, 5vw, 5rem);
@@ -44,6 +45,11 @@ main h3 {
   margin-top: 2rem;
   margin-bottom: 0.5rem;
   font-size: 1.25rem;
+}
+
+main a {
+  color: var(--primary-colour);
+  text-decoration: none;
 }
 
 footer {
@@ -77,12 +83,4 @@ footer a:hover {
 
 .material-symbols-outlined {
   font-size: 1.4rem;
-}
-
-/* Responsive tweaks – kept minimal */
-@media (max-width: 600px) {
-  main {
-    margin: 2vh 4vw;
-    border-radius: 12px;
-  }
 }
